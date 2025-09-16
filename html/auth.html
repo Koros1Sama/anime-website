@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عالم الأنميات - تسجيل الدخول</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-play-circle"></i>
+                    <span>عالم الأنميات</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="favorites.html" class="nav-link"><i class="fas fa-star"></i> المفضلة</a></li>
+                    <li><a href="characters.html" class="nav-link"><i class="fas fa-users"></i> الشخصيات</a></li>
+                    <li><a href="news.html" class="nav-link"><i class="fas fa-newspaper"></i> الأخبار</a></li>
+                    <li><a href="auth.html" class="nav-link active"><i class="fas fa-user"></i> تسجيل الدخول</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="auth-section">
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <button class="tab-btn active" data-tab="login">
+                        <i class="fas fa-sign-in-alt"></i> تسجيل الدخول
+                    </button>
+                    <button class="tab-btn" data-tab="register">
+                        <i class="fas fa-user-plus"></i> إنشاء حساب
+                    </button>
+                </div>
+
+                <!-- Login Form -->
+                <div id="login" class="auth-form active">
+                    <div class="form-header">
+                        <h2><i class="fas fa-sign-in-alt"></i> تسجيل الدخول</h2>
+                        <p>مرحباً بعودتك إلى عالم الأنميات</p>
+                    </div>
+
+                    <form id="loginForm" novalidate>
+                        <div class="form-group">
+                            <label for="loginEmail">
+                                <i class="fas fa-envelope"></i> البريد الإلكتروني
+                            </label>
+                            <input type="email" id="loginEmail" name="email" required>
+                            <div class="error-message" id="loginEmailError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="loginPassword">
+                                <i class="fas fa-lock"></i> كلمة المرور
+                            </label>
+                            <div class="password-input">
+                                <input type="password" id="loginPassword" name="password" required>
+                                <button type="button" class="toggle-password" data-target="loginPassword">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                            <div class="error-message" id="loginPasswordError"></div>
+                        </div>
+
+                        <div class="form-options">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="rememberMe">
+                                <span class="checkmark"></span>
+                                تذكرني
+                            </label>
+                            <a href="#" class="forgot-password">نسيت كلمة المرور؟</a>
+                        </div>
+
+                        <button type="submit" class="auth-btn">
+                            <i class="fas fa-sign-in-alt"></i> تسجيل الدخول
+                        </button>
+
+                        <div class="social-login">
+                            <p>أو سجل الدخول باستخدام</p>
+                            <div class="social-buttons">
+                                <button type="button" class="social-btn google">
+                                    <i class="fab fa-google"></i> Google
+                                </button>
+                                <button type="button" class="social-btn facebook">
+                                    <i class="fab fa-facebook"></i> Facebook
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Register Form -->
+                <div id="register" class="auth-form">
+                    <div class="form-header">
+                        <h2><i class="fas fa-user-plus"></i> إنشاء حساب جديد</h2>
+                        <p>انضم إلى مجتمع محبي الأنميات</p>
+                    </div>
+
+                    <form id="registerForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">
+                                    <i class="fas fa-user"></i> الاسم الأول
+                                </label>
+                                <input type="text" id="firstName" name="firstName" required>
+                                <div class="error-message" id="firstNameError"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="lastName">
+                                    <i class="fas fa-user"></i> الاسم الأخير
+                                </label>
+                                <input type="text" id="lastName" name="lastName" required>
+                                <div class="error-message" id="lastNameError"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="registerEmail">
+                                <i class="fas fa-envelope"></i> البريد الإلكتروني
+                            </label>
+                            <input type="email" id="registerEmail" name="email" required>
+                            <div class="error-message" id="registerEmailError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="username">
+                                <i class="fas fa-at"></i> اسم المستخدم
+                            </label>
+                            <input type="text" id="username" name="username" required>
+                            <div class="error-message" id="usernameError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="registerPassword">
+                                <i class="fas fa-lock"></i> كلمة المرور
+                            </label>
+                            <div class="password-input">
+                                <input type="password" id="registerPassword" name="password" required>
+                                <button type="button" class="toggle-password" data-target="registerPassword">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                            <div class="password-strength" id="passwordStrength"></div>
+                            <div class="error-message" id="registerPasswordError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirmPassword">
+                                <i class="fas fa-lock"></i> تأكيد كلمة المرور
+                            </label>
+                            <div class="password-input">
+                                <input type="password" id="confirmPassword" name="confirmPassword" required>
+                                <button type="button" class="toggle-password" data-target="confirmPassword">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                            <div class="error-message" id="confirmPasswordError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="birthDate">
+                                <i class="fas fa-calendar"></i> تاريخ الميلاد
+                            </label>
+                            <input type="date" id="birthDate" name="birthDate" required>
+                            <div class="error-message" id="birthDateError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="favoriteAnime">
+                                <i class="fas fa-heart"></i> الأنمي المفضل
+                            </label>
+                            <select id="favoriteAnime" name="favoriteAnime" required>
+                                <option value="">اختر الأنمي المفضل</option>
+                                <option value="attack-on-titan">Attack on Titan</option>
+                                <option value="naruto">Naruto</option>
+                                <option value="one-piece">One Piece</option>
+                                <option value="my-hero-academia">My Hero Academia</option>
+                                <option value="demon-slayer">Demon Slayer</option>
+                                <option value="other">أخرى</option>
+                            </select>
+                            <div class="error-message" id="favoriteAnimeError"></div>
+                        </div>
+
+                        <div class="form-options">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="agreeTerms" required>
+                                <span class="checkmark"></span>
+                                أوافق على <a href="#" class="terms-link">الشروط والأحكام</a>
+                            </label>
+                            <div class="error-message" id="agreeTermsError"></div>
+                        </div>
+
+                        <div class="form-options">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="newsletter">
+                                <span class="checkmark"></span>
+                                أريد الحصول على النشرة الإخبارية
+                            </label>
+                        </div>
+
+                        <button type="submit" class="auth-btn">
+                            <i class="fas fa-user-plus"></i> إنشاء الحساب
+                        </button>
+
+                        <div class="social-login">
+                            <p>أو سجل باستخدام</p>
+                            <div class="social-buttons">
+                                <button type="button" class="social-btn google">
+                                    <i class="fab fa-google"></i> Google
+                                </button>
+                                <button type="button" class="social-btn facebook">
+                                    <i class="fab fa-facebook"></i> Facebook
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-play-circle"></i> عالم الأنميات</h3>
+                <p>وجهتك الأولى لاكتشاف أفضل الأنميات والشخصيات المحبوبة</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-link"></i> روابط سريعة</h3>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="favorites.html">المفضلة</a></li>
+                    <li><a href="characters.html">الشخصيات</a></li>
+                    <li><a href="news.html">الأخبار</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-envelope"></i> تواصل معنا</h3>
+                <p><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</p>
+                <p><i class="fas fa-phone"></i> +966 50 123 4567</p>
+                <p><i class="fas fa-envelope"></i> info@animeworld.com</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 عالم الأنميات. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/auth.js"></script>
+</body>
+</html>
+

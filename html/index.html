@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عالم الأنميات - الصفحة الرئيسية</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-play-circle"></i>
+                    <span>عالم الأنميات</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="favorites.html" class="nav-link"><i class="fas fa-star"></i> المفضلة</a></li>
+                    <li><a href="characters.html" class="nav-link"><i class="fas fa-users"></i> الشخصيات</a></li>
+                    <li><a href="news.html" class="nav-link"><i class="fas fa-newspaper"></i> الأخبار</a></li>
+                    <li><a href="auth.html" class="nav-link"><i class="fas fa-user"></i> تسجيل الدخول</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>مرحباً بك في عالم الأنميات</h1>
+                <p>اكتشف أفضل الأنميات والشخصيات المحبوبة من جميع أنحاء العالم</p>
+                <button class="cta-button" id="exploreBtn">
+                    <i class="fas fa-rocket"></i>
+                    ابدأ الاستكشاف
+                </button>
+            </div>
+            <div class="hero-image">
+                <div id="wowslider-container">
+                    <!-- سيتم إضافة WowSlider هنا -->
+                    <div class="slider-placeholder">
+                        <img src="../images/attack_on_titan_1.jpg" alt="Attack on Titan" class="slider-image active">
+                        <img src="../images/naruto_1.jpg" alt="Naruto" class="slider-image">
+                        <img src="../images/one_piece_1.jpg" alt="One Piece" class="slider-image">
+                        <img src="../images/my_hero_academia_1.jpg" alt="My Hero Academia" class="slider-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-anime">
+            <div class="container">
+                <h2><i class="fas fa-fire"></i> الأنميات الشائعة</h2>
+                <div class="anime-grid">
+                    <div class="anime-card">
+                        <img src="../images/attack_on_titan_1.jpg" alt="Attack on Titan">
+                        <div class="card-content">
+                            <h3>Attack on Titan</h3>
+                            <p>عالم تحيط به الجدران العملاقة لحماية البشرية من العمالقة المفترسة</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>9.8/10</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="anime-card">
+                        <img src="../images/naruto_1.jpg" alt="Naruto">
+                        <div class="card-content">
+                            <h3>Naruto</h3>
+                            <p>قصة نينجا شاب يسعى للاعتراف به ويحلم بأن يصبح هوكاجي القرية</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>9.5/10</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="anime-card">
+                        <img src="../images/one_piece_1.jpg" alt="One Piece">
+                        <div class="card-content">
+                            <h3>One Piece</h3>
+                            <p>مغامرات مونكي دي لوفي وطاقمه في البحث عن الكنز الأسطوري</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>9.7/10</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <aside class="sidebar">
+            <div class="widget">
+                <h3><i class="fas fa-chart-line"></i> الأكثر مشاهدة</h3>
+                <ul class="trending-list">
+                    <li><i class="fas fa-trophy"></i> Attack on Titan</li>
+                    <li><i class="fas fa-medal"></i> Demon Slayer</li>
+                    <li><i class="fas fa-award"></i> My Hero Academia</li>
+                    <li><i class="fas fa-star"></i> One Piece</li>
+                    <li><i class="fas fa-heart"></i> Naruto</li>
+                </ul>
+            </div>
+            
+            <div class="widget">
+                <h3><i class="fas fa-calendar"></i> أحدث الإصدارات</h3>
+                <div class="latest-releases">
+                    <div class="release-item">
+                        <img src="../images/demon_slayer_1.jpg" alt="Demon Slayer">
+                        <div class="release-info">
+                            <h4>Demon Slayer</h4>
+                            <span>الحلقة الجديدة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-play-circle"></i> عالم الأنميات</h3>
+                <p>وجهتك الأولى لاكتشاف أفضل الأنميات والشخصيات المحبوبة</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-link"></i> روابط سريعة</h3>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="favorites.html">المفضلة</a></li>
+                    <li><a href="characters.html">الشخصيات</a></li>
+                    <li><a href="news.html">الأخبار</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-envelope"></i> تواصل معنا</h3>
+                <p><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</p>
+                <p><i class="fas fa-phone"></i> +966 50 123 4567</p>
+                <p><i class="fas fa-envelope"></i> info@animeworld.com</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 عالم الأنميات. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
+

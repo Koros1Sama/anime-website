@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عالم الأنميات - المفضلة</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-play-circle"></i>
+                    <span>عالم الأنميات</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="favorites.html" class="nav-link active"><i class="fas fa-star"></i> المفضلة</a></li>
+                    <li><a href="characters.html" class="nav-link"><i class="fas fa-users"></i> الشخصيات</a></li>
+                    <li><a href="news.html" class="nav-link"><i class="fas fa-newspaper"></i> الأخبار</a></li>
+                    <li><a href="auth.html" class="nav-link"><i class="fas fa-user"></i> تسجيل الدخول</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1><i class="fas fa-star"></i> الأنميات المفضلة</h1>
+                <p>اكتشف أفضل الأنميات المختارة بعناية</p>
+            </div>
+        </section>
+
+        <section class="favorites-content">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="fas fa-th"></i> الكل
+                    </button>
+                    <button class="filter-btn" data-filter="action">
+                        <i class="fas fa-fist-raised"></i> أكشن
+                    </button>
+                    <button class="filter-btn" data-filter="adventure">
+                        <i class="fas fa-compass"></i> مغامرة
+                    </button>
+                    <button class="filter-btn" data-filter="shounen">
+                        <i class="fas fa-fire"></i> شونين
+                    </button>
+                </div>
+
+                <div class="favorites-grid">
+                    <div class="favorite-item" data-category="action shounen">
+                        <div class="favorite-card">
+                            <img src="../images/attack_on_titan_1.jpg" alt="Attack on Titan">
+                            <div class="card-overlay">
+                                <div class="card-info">
+                                    <h3>Attack on Titan</h3>
+                                    <p>الحلقات: 87</p>
+                                    <p>التقييم: 9.8/10</p>
+                                    <div class="genres">
+                                        <span class="genre">أكشن</span>
+                                        <span class="genre">دراما</span>
+                                        <span class="genre">خيال</span>
+                                    </div>
+                                    <button class="add-to-favorites" data-anime="attack-on-titan">
+                                        <i class="fas fa-heart"></i> إضافة للمفضلة
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="favorite-item" data-category="action adventure shounen">
+                        <div class="favorite-card">
+                            <img src="../images/naruto_1.jpg" alt="Naruto">
+                            <div class="card-overlay">
+                                <div class="card-info">
+                                    <h3>Naruto</h3>
+                                    <p>الحلقات: 720</p>
+                                    <p>التقييم: 9.5/10</p>
+                                    <div class="genres">
+                                        <span class="genre">أكشن</span>
+                                        <span class="genre">مغامرة</span>
+                                        <span class="genre">شونين</span>
+                                    </div>
+                                    <button class="add-to-favorites" data-anime="naruto">
+                                        <i class="fas fa-heart"></i> إضافة للمفضلة
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="favorite-item" data-category="adventure shounen">
+                        <div class="favorite-card">
+                            <img src="../images/one_piece_1.jpg" alt="One Piece">
+                            <div class="card-overlay">
+                                <div class="card-info">
+                                    <h3>One Piece</h3>
+                                    <p>الحلقات: 1000+</p>
+                                    <p>التقييم: 9.7/10</p>
+                                    <div class="genres">
+                                        <span class="genre">مغامرة</span>
+                                        <span class="genre">كوميديا</span>
+                                        <span class="genre">شونين</span>
+                                    </div>
+                                    <button class="add-to-favorites" data-anime="one-piece">
+                                        <i class="fas fa-heart"></i> إضافة للمفضلة
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="favorite-item" data-category="action shounen">
+                        <div class="favorite-card">
+                            <img src="../images/my_hero_academia_1.jpg" alt="My Hero Academia">
+                            <div class="card-overlay">
+                                <div class="card-info">
+                                    <h3>My Hero Academia</h3>
+                                    <p>الحلقات: 138</p>
+                                    <p>التقييم: 9.3/10</p>
+                                    <div class="genres">
+                                        <span class="genre">أكشن</span>
+                                        <span class="genre">مدرسي</span>
+                                        <span class="genre">شونين</span>
+                                    </div>
+                                    <button class="add-to-favorites" data-anime="my-hero-academia">
+                                        <i class="fas fa-heart"></i> إضافة للمفضلة
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-section">
+                    <h2><i class="fas fa-chart-bar"></i> إحصائيات الأنميات</h2>
+                    <table class="anime-stats-table">
+                        <thead>
+                            <tr>
+                                <th>الأنمي</th>
+                                <th>عدد الحلقات</th>
+                                <th>التقييم</th>
+                                <th>النوع</th>
+                                <th>سنة الإصدار</th>
+                                <th>الحالة</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Attack on Titan</td>
+                                <td>87</td>
+                                <td>9.8/10</td>
+                                <td>أكشن، دراما</td>
+                                <td>2013</td>
+                                <td><span class="status completed">مكتمل</span></td>
+                            </tr>
+                            <tr>
+                                <td>Naruto</td>
+                                <td>720</td>
+                                <td>9.5/10</td>
+                                <td>أكشن، مغامرة</td>
+                                <td>2002</td>
+                                <td><span class="status completed">مكتمل</span></td>
+                            </tr>
+                            <tr>
+                                <td>One Piece</td>
+                                <td>1000+</td>
+                                <td>9.7/10</td>
+                                <td>مغامرة، كوميديا</td>
+                                <td>1999</td>
+                                <td><span class="status ongoing">مستمر</span></td>
+                            </tr>
+                            <tr>
+                                <td>My Hero Academia</td>
+                                <td>138</td>
+                                <td>9.3/10</td>
+                                <td>أكشن، مدرسي</td>
+                                <td>2016</td>
+                                <td><span class="status ongoing">مستمر</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="top-lists">
+                    <div class="list-container">
+                        <h3><i class="fas fa-trophy"></i> الأعلى تقييماً</h3>
+                        <ol class="top-list">
+                            <li>Attack on Titan - 9.8/10</li>
+                            <li>One Piece - 9.7/10</li>
+                            <li>Naruto - 9.5/10</li>
+                            <li>My Hero Academia - 9.3/10</li>
+                            <li>Demon Slayer - 9.2/10</li>
+                        </ol>
+                    </div>
+
+                    <div class="list-container">
+                        <h3><i class="fas fa-clock"></i> الأطول مدة</h3>
+                        <ol class="top-list">
+                            <li>One Piece - 1000+ حلقة</li>
+                            <li>Naruto - 720 حلقة</li>
+                            <li>My Hero Academia - 138 حلقة</li>
+                            <li>Attack on Titan - 87 حلقة</li>
+                            <li>Demon Slayer - 44 حلقة</li>
+                        </ol>
+                    </div>
+
+                    <div class="list-container">
+                        <h3><i class="fas fa-heart"></i> الأكثر شعبية</h3>
+                        <ul class="popularity-list">
+                            <li><i class="fas fa-fire"></i> Attack on Titan</li>
+                            <li><i class="fas fa-star"></i> Demon Slayer</li>
+                            <li><i class="fas fa-bolt"></i> My Hero Academia</li>
+                            <li><i class="fas fa-ship"></i> One Piece</li>
+                            <li><i class="fas fa-leaf"></i> Naruto</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-play-circle"></i> عالم الأنميات</h3>
+                <p>وجهتك الأولى لاكتشاف أفضل الأنميات والشخصيات المحبوبة</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-link"></i> روابط سريعة</h3>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="favorites.html">المفضلة</a></li>
+                    <li><a href="characters.html">الشخصيات</a></li>
+                    <li><a href="news.html">الأخبار</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-envelope"></i> تواصل معنا</h3>
+                <p><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</p>
+                <p><i class="fas fa-phone"></i> +966 50 123 4567</p>
+                <p><i class="fas fa-envelope"></i> info@animeworld.com</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 عالم الأنميات. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/favorites.js"></script>
+</body>
+</html>
+

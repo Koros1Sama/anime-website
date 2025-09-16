@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عالم الأنميات - تواصل معنا</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-play-circle"></i>
+                    <span>عالم الأنميات</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="favorites.html" class="nav-link"><i class="fas fa-star"></i> المفضلة</a></li>
+                    <li><a href="characters.html" class="nav-link"><i class="fas fa-users"></i> الشخصيات</a></li>
+                    <li><a href="news.html" class="nav-link"><i class="fas fa-newspaper"></i> الأخبار</a></li>
+                    <li><a href="auth.html" class="nav-link"><i class="fas fa-user"></i> تسجيل الدخول</a></li>
+                    <li><a href="contact.html" class="nav-link active"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1><i class="fas fa-envelope"></i> تواصل معنا</h1>
+                <p>نحن هنا للإجابة على جميع استفساراتك حول عالم الأنميات</p>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form-section">
+                        <h2><i class="fas fa-paper-plane"></i> أرسل لنا رسالة</h2>
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactName">
+                                        <i class="fas fa-user"></i> الاسم الكامل
+                                    </label>
+                                    <input type="text" id="contactName" name="name" required>
+                                    <div class="error-message" id="nameError"></div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contactEmail">
+                                        <i class="fas fa-envelope"></i> البريد الإلكتروني
+                                    </label>
+                                    <input type="email" id="contactEmail" name="email" required>
+                                    <div class="error-message" id="emailError"></div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactPhone">
+                                    <i class="fas fa-phone"></i> رقم الهاتف (اختياري)
+                                </label>
+                                <input type="tel" id="contactPhone" name="phone">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactSubject">
+                                    <i class="fas fa-tag"></i> الموضوع
+                                </label>
+                                <select id="contactSubject" name="subject" required>
+                                    <option value="">اختر الموضوع</option>
+                                    <option value="general">استفسار عام</option>
+                                    <option value="suggestion">اقتراح</option>
+                                    <option value="complaint">شكوى</option>
+                                    <option value="technical">مشكلة تقنية</option>
+                                    <option value="partnership">شراكة</option>
+                                    <option value="other">أخرى</option>
+                                </select>
+                                <div class="error-message" id="subjectError"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactMessage">
+                                    <i class="fas fa-comment"></i> الرسالة
+                                </label>
+                                <textarea id="contactMessage" name="message" rows="6" required placeholder="اكتب رسالتك هنا..."></textarea>
+                                <div class="error-message" id="messageError"></div>
+                                <div class="character-count">
+                                    <span id="charCount">0</span>/500 حرف
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="checkbox-container">
+                                    <input type="checkbox" id="copyMe">
+                                    <span class="checkmark"></span>
+                                    أرسل نسخة من الرسالة إلى بريدي الإلكتروني
+                                </label>
+                            </div>
+
+                            <button type="submit" class="submit-btn">
+                                <i class="fas fa-paper-plane"></i> إرسال الرسالة
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="contact-info-section">
+                        <h2><i class="fas fa-info-circle"></i> معلومات التواصل</h2>
+                        
+                        <div class="contact-info-card">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="info-content">
+                                    <h3>العنوان</h3>
+                                    <p>الرياض، المملكة العربية السعودية<br>
+                                    حي الملك فهد، شارع الأمير محمد بن عبدالعزيز</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="info-content">
+                                    <h3>الهاتف</h3>
+                                    <p>+966 50 123 4567<br>
+                                    +966 11 456 7890</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="info-content">
+                                    <h3>البريد الإلكتروني</h3>
+                                    <p>info@animeworld.com<br>
+                                    support@animeworld.com</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="info-content">
+                                    <h3>ساعات العمل</h3>
+                                    <p>الأحد - الخميس: 9:00 ص - 6:00 م<br>
+                                    الجمعة - السبت: 10:00 ص - 4:00 م</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-contact">
+                            <h3><i class="fas fa-share-alt"></i> تابعنا على</h3>
+                            <div class="social-links-contact">
+                                <a href="#" class="social-link facebook">
+                                    <i class="fab fa-facebook"></i>
+                                    <span>Facebook</span>
+                                </a>
+                                <a href="#" class="social-link twitter">
+                                    <i class="fab fa-twitter"></i>
+                                    <span>Twitter</span>
+                                </a>
+                                <a href="#" class="social-link instagram">
+                                    <i class="fab fa-instagram"></i>
+                                    <span>Instagram</span>
+                                </a>
+                                <a href="#" class="social-link youtube">
+                                    <i class="fab fa-youtube"></i>
+                                    <span>YouTube</span>
+                                </a>
+                                <a href="#" class="social-link discord">
+                                    <i class="fab fa-discord"></i>
+                                    <span>Discord</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Section -->
+                <div class="faq-section">
+                    <h2><i class="fas fa-question-circle"></i> الأسئلة الشائعة</h2>
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>كيف يمكنني إضافة أنمي جديد للموقع؟</h3>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>يمكنك إرسال اقتراحك عبر نموذج التواصل أعلاه أو مراسلتنا على البريد الإلكتروني. سنقوم بمراجعة الاقتراح وإضافته إذا كان مناسباً.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>هل الموقع مجاني الاستخدام؟</h3>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>نعم، الموقع مجاني تماماً. يمكنك تصفح جميع المحتويات والمعلومات دون أي رسوم.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>كيف يمكنني الإبلاغ عن مشكلة في الموقع؟</h3>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>يمكنك الإبلاغ عن أي مشكلة تقنية عبر اختيار "مشكلة تقنية" في نموذج التواصل أعلاه، وسنقوم بحل المشكلة في أسرع وقت ممكن.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>هل يمكنني المساهمة في كتابة المحتوى؟</h3>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>نرحب بالمساهمات! يمكنك التواصل معنا عبر البريد الإلكتروني أو نموذج التواصل لمناقشة إمكانية المساهمة في كتابة المحتوى.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Section -->
+                <div class="map-section">
+                    <h2><i class="fas fa-map"></i> موقعنا</h2>
+                    <div class="map-placeholder">
+                        <div class="map-content">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>الرياض، المملكة العربية السعودية</h3>
+                            <p>حي الملك فهد، شارع الأمير محمد بن عبدالعزيز</p>
+                            <button class="map-btn">
+                                <i class="fas fa-directions"></i> احصل على الاتجاهات
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-play-circle"></i> عالم الأنميات</h3>
+                <p>وجهتك الأولى لاكتشاف أفضل الأنميات والشخصيات المحبوبة</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-link"></i> روابط سريعة</h3>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="favorites.html">المفضلة</a></li>
+                    <li><a href="characters.html">الشخصيات</a></li>
+                    <li><a href="news.html">الأخبار</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-envelope"></i> تواصل معنا</h3>
+                <p><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</p>
+                <p><i class="fas fa-phone"></i> +966 50 123 4567</p>
+                <p><i class="fas fa-envelope"></i> info@animeworld.com</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 عالم الأنميات. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/contact.js"></script>
+</body>
+</html>
+
